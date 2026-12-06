@@ -1,6 +1,16 @@
-# Prime Property
+<div align="center">
+
+# 🏡 Prime Property
 
 **A property website and an internal listing workspace for agents.**
+
+![Next.js 16](https://img.shields.io/badge/Next.js-16-111827?style=flat&logo=nextdotjs&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-149ECA?style=flat&logo=react&logoColor=white)
+![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript&logoColor=white)
+
+</div>
+
+---
 
 Prime Property pairs a public real-estate catalog with an agent portal. Visitors can browse and filter listings; staff can review properties, while superadmins manage listings, administrator accounts, and audit history. The interface uses Indonesian, Rupiah prices, and Jakarta time.
 
